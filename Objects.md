@@ -5,7 +5,7 @@
 | Player | data | pid, name
 | Node | data | nid, owner, rotation |  Players
 | Unit Class | data | 
-| Unit | data, MoveTo | uid, owner, hits, location(nid), dest(nid). CLASS: maxhits, speed | Player, Node
+| Unit | data, MoveTo, Apply velocity to object | uid, owner, hits, location(nid), dest(nid). CLASS: maxhits, speed | Player, Node
 | NodeManager | Node list<br>Calculate factions at nodes for combat | Node[] | Node
 | UnitManager | Unit list | Unit[] | Unit
 | GameManager |

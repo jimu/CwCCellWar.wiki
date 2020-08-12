@@ -1,3 +1,7 @@
+# Pitch
+
+CelWar reenacts the Battle of Cowshed at Manor Farm and subsequent explosive Assault on Animal Farm Windmill.  Humans and 
+
 # Summary
 
 A simple cell war type game.   It is played by two or more players or ai's. The components of the game are **nodes** and **units** played on an otherwise empty map.
